@@ -1,0 +1,70 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+db.sqlite3
+local_settings.py
+.env
+.env.*
+.vscode/
+.idea/
+
+# Django static/media
+media/
+staticfiles/
+static/
+
+# AI Models / Datasets
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.onnx
+data/
+datasets/
+logs/
+runs/
+wandb/
+tensorboard/
+
+# Samples / Temporary
+sample_data/
+tmp/
+temp/
+
+# Docker / Deployment
+*.pid
+*.log
+*.seed
+*.key
+*.pem
+*.crt
+*.csr
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+Scripts/
+bin/
+lib/
+pyvenv.cfg
+
+# Node / Frontend (if added later)
+node_modules/
+dist/
+build/
+.cache/
+
+# OS / IDE Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.bak
+*.tmp
